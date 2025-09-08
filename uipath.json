@@ -1,0 +1,41 @@
+{
+    "entryPoints": [
+        {
+            "filePath": "agent",
+            "uniqueId": "c06e07e0-6f79-49bf-86f9-6abce46e597c",
+            "type": "agent",
+            "input": {
+                "type": "object",
+                "properties": {
+                    "youtube_url": {
+                        "title": "Youtube Url",
+                        "type": "string"
+                    },
+                    "user_query": {
+                        "title": "User Query",
+                        "type": "string"
+                    }
+                },
+                "required": [
+                    "youtube_url",
+                    "user_query"
+                ]
+            },
+            "output": {
+                "type": "object",
+                "properties": {
+                    "user_query_summary": {
+                        "default": null,
+                        "title": "User Query Summary",
+                        "type": "string"
+                    }
+                },
+                "required": []
+            }
+        }
+    ],
+    "bindings": {
+        "version": "2.0",
+        "resources": []
+    }
+}
